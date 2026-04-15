@@ -1,0 +1,74 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 背景圆角矩形 -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M24,24 L84,24 Q88,24 88,28 L88,80 Q88,84 84,84 L24,84 Q20,84 20,80 L20,28 Q20,24 24,24 Z"/>
+
+    <!-- 纸质清单背景 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,30 L76,30 Q78,30 78,32 L78,78 Q78,80 76,80 L32,80 Q30,80 30,78 L30,32 Q30,30 32,30 Z"/>
+
+    <!-- 清单顶部装饰条 -->
+    <path
+        android:fillColor="#818CF8"
+        android:pathData="M30,30 L78,30 L78,40 L30,40 Z"/>
+
+    <!-- 左侧绑定线 -->
+    <path
+        android:fillColor="#E0E7FF"
+        android:pathData="M38,42 L42,42 L42,76 L38,76 Z"/>
+
+    <!-- 第一条任务项 - 已完成 -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M50,50 L56,56 L64,48"
+        android:strokeWidth="3"
+        android:strokeColor="#10B981"
+        android:fillAlpha="0"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"/>
+    <path
+        android:fillColor="#CBD5E1"
+        android:strokeWidth="0"
+        android:pathData="M62,52 L72,52 L72,56 L62,56 Z"/>
+
+    <!-- 第二条任务项 -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:strokeWidth="0"
+        android:pathData="M50,62 L72,62 L72,66 L50,66 Z"/>
+
+    <!-- 第三条任务项 -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:strokeWidth="0"
+        android:pathData="M50,70 L68,70 L68,74 L50,74 Z"/>
+
+    <!-- 复选框 - 第一项 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeColor="#10B981"
+        android:pathData="M46,49 L46,59 L56,59 L56,49 Z"/>
+
+    <!-- 复选框 - 第二项 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeColor="#94A3B8"
+        android:pathData="M46,61 L46,71 L56,71 L56,61 Z"/>
+
+    <!-- 复选框 - 第三项 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeColor="#94A3B8"
+        android:pathData="M46,69 L46,79 L56,79 L56,69 Z"/>
+
+</vector>
